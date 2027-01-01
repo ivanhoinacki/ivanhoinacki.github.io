@@ -152,8 +152,8 @@ export const resumeEn: ResumeContent = {
     light: "Switch to light theme",
   },
   headline:
-    "Senior Software Engineer | Backend, Full Stack & Software Architecture | Node.js, TypeScript, AWS, distributed systems, and applied AI",
-  meta: "Brazil, UTC-3 | Remote / Global | English: B1+/B2, daily professional use",
+    "Senior Software Engineer & Technical Lead | Backend, Full Stack & Software Architecture | Node.js, TypeScript, PHP, AWS, distributed systems, and applied AI",
+  meta: "Brazil, UTC-3 | Remote / Global | English: B2, daily professional use",
   scheduleLabel: "Meeting with Ivan Hoinacki - 30min",
   technologiesLabel: "Technologies",
   downloads: [
@@ -199,20 +199,21 @@ export const resumeEn: ResumeContent = {
     },
   ],
   summary: [
-    "Senior Software Engineer and Software Architect with more than 15 years of experience designing, modernizing, and operating distributed systems, cloud platforms, and critical product integrations. Hands-on background across travel, e-commerce, retail, banking, ERP, and industrial automation, combining technical depth with leadership of complex deliveries.",
-    "At Luxury Escapes, I own end-to-end changes across B2C, B2B, and administrative services and interfaces in the Experiences vertical, covering search, availability, bookings, vouchers, orders, analytics, and global travel provider integrations. I scaled an AI-powered curation platform roughly 16-fold and work hands-on with TypeScript, Node.js, React, Ruby, PostgreSQL, BigQuery, Datadog, and AWS.",
+    "Senior Software Engineer and Software Architect with more than 15 years of experience designing, modernizing, and operating distributed systems, cloud platforms, and critical product integrations. Hands-on background across financial software, travel, e-commerce, retail, banking, ERP, and industrial automation, combining technical depth with leadership of complex deliveries.",
+    "At Prophix, I lead engineering for financial software, focusing on architecture, code quality, mentoring, production observability, and responsible AI adoption. I also work part-time as an independent AI evaluator at GreenLight Workforce Solutions, reviewing AI-generated websites and prototypes against functional, visual, and prompt-adherence criteria. Previously at Luxury Escapes, I owned integrations and scaled an AI-powered curation platform roughly 16-fold.",
     "I work in remote international teams as a hands-on engineer and technical reference, turning ambiguous problems into architecture, tested software, observable rollouts, and reliable operations. I design agent ecosystems around specifications, service-level context, automation, tests, and human review while retaining accountability for security, quality, and production behavior.",
   ],
   highlights: [
-    "Expanded Luxury Escapes' AI-powered attraction curation roughly 16-fold, from 75 attractions in 5 cities to more than 1,193 attractions across 18 countries and 56 cities, with automated validation against hallucinations, duplicates, and invalid geographic data.",
-    "Evolved B2B integrations with global travel providers across availability, bookings, vouchers, cancellations, fares, reconciliation, and external failure handling.",
+    "Established a production observability baseline with Datadog and designed a guided, tested coding-agent adoption program for engineers.",
+    "Expanded Luxury Escapes' AI-powered attraction curation roughly 16-fold, from 75 attractions in 5 cities to more than 1,193 attractions across multiple countries and cities, with automated validation against hallucinations, duplicates, and invalid geographic data.",
+    "Evolved B2B integrations with global travel providers across availability, bookings, vouchers, cancellations, fares, reconciliation, and external failure handling, with contract-first design, safe idempotent retries, and per-partner observability.",
     "Reduced distributed logging costs by approximately 40% at ALLOS by combining OpenTelemetry, Prometheus, and Grafana in a hybrid observability architecture.",
     "Standardized CI/CD, GitOps, quality, security, and cloud governance across 67 repositories, creating a shared operational foundation for more than 12 multidisciplinary squads.",
     "Reduced critical bugs from 69 to 35 in 4 weeks by structuring triage, impact-based prioritization, coordinated fixes, and continuous validation with the team.",
     "Built Limber Software's web engineering foundations from scratch and helped scale an initial team of 2 into specialized backend, frontend, mobile, and quality teams.",
   ],
   skills: [
-    "Backend: TypeScript, Node.js, NestJS, Express, Java, Spring Boot, Spring Data (JPA/Hibernate), Spring Security, Actuator, Python, FastAPI, Ruby on Rails, Go, C#, ASP.NET, REST, GraphQL, gRPC, OpenAPI.",
+    "Backend: TypeScript, Node.js, NestJS, Express, PHP, Laravel, Java, Spring Boot, Spring Data (JPA/Hibernate), Spring Security, Actuator, Python, FastAPI, Ruby on Rails, Go, C#, ASP.NET, REST, GraphQL, gRPC, OpenAPI.",
     "Frontend: React, Angular, AngularJS, and Vue.js.",
     "Cloud and platform: AWS Lambda, API Gateway, Cognito, S3, EventBridge, SNS, SQS, SST, Azure, GCP, Docker, Kubernetes, Terraform, Helm, GitHub Actions, CircleCI, GitLab CI, and Azure DevOps.",
     "Data and observability: PostgreSQL, PostGIS, DynamoDB, MongoDB, Redis, BigQuery, Snowplow, Datadog, OpenTelemetry, Prometheus, and Grafana.",
@@ -223,19 +224,45 @@ export const resumeEn: ResumeContent = {
   ],
   experience: [
     {
+      role: "Senior Technical Lead III",
+      company: "Prophix",
+      companyUrl: "https://www.prophix.com/",
+      location: "Remote | Toronto, Canada",
+      period: "October 2026 – Present",
+      intro: "Financial performance management software for mid-market and enterprise finance teams.",
+      bullets: [
+        "Lead engineering for financial software across architecture, engineering standards, code review, mentoring, and collaboration with Product and QA.",
+        "Improve banking integrations, automated quality checks, release reliability, and database migration practices.",
+        "Established a Datadog production-performance baseline and created reusable dashboard and monitoring templates.",
+        "Designed a guided and tested adoption program for coding agents, including shared rules, skills, hooks, security checks, and hands-on workshops.",
+        "Proposed and piloted a shared engineering knowledge base using PostgreSQL, pgvector, embeddings, FastAPI, and MCP, with source attribution and safeguards for sensitive data.",
+      ],
+      technologies: "PHP, Laravel, React, MySQL, Redis, AWS, Docker, GitHub Actions, PHPUnit, SonarQube, Datadog, Python, FastAPI, PostgreSQL, pgvector, Claude Code, MCP",
+    },
+    {
+      role: "AI Trainer (independent contractor, part-time)",
+      company: "GreenLight Workforce Solutions",
+      location: "Remote",
+      period: "July 2026 – Present",
+      bullets: [
+        "Evaluate AI-generated websites and prototypes side by side against visual quality, functionality, and adherence to instructions, providing written evidence-based justifications.",
+        "Review completed evaluations as part of a quality review process.",
+      ],
+    },
+    {
       role: "Senior Software Engineer",
       company: "Luxury Escapes",
       companyUrl: "https://luxuryescapes.com",
       location: "Remote | Melbourne, Australia",
-      period: "February 2026 – Present",
+      period: "February 2026 – September 2026",
       intro:
         "Global travel e-commerce company offering accommodation, experiences, tours, transfers, and travel packages across international markets.",
       bullets: [
-        "Own end-to-end changes across a distributed ecosystem of B2C, B2B, and administrative services and interfaces for search, availability, bookings, vouchers, and provider integrations in the Experiences vertical.",
-        "Implement cross-domain changes in Node.js, TypeScript, and Ruby services owned by different squads, validating contracts, behavior, and integration before review by the owning team and production rollout.",
-        "Scaled an AI-powered attraction curation pipeline from 75 attractions in 5 cities to more than 1,193 attractions across 18 countries and 56 cities.",
+        "Owned end-to-end changes across a distributed ecosystem of B2C, B2B, and administrative services and interfaces for search, availability, bookings, vouchers, and provider integrations in the Experiences vertical.",
+        "Implemented cross-domain changes in Node.js, TypeScript, and Ruby services owned by different squads, validating contracts, behavior, and integration before review by the owning team and production rollout.",
+        "Scaled an AI-powered attraction curation pipeline from 75 attractions in 5 cities to more than 1,193 attractions across multiple countries and cities.",
         "Automated curation validation without requiring manual review for each attraction, combining guardrails, geocoding, Google Places, deduplication, and quality rules to block invalid or hallucinated data before publication.",
-        "Evolved B2B integrations with global travel providers across availability, bookings, vouchers, cancellations, fare mapping, reconciliation, and external failure handling.",
+        "Evolved B2B integrations with global travel providers across availability, bookings, vouchers, cancellations, fare mapping, reconciliation, and external failure handling, with contract-first design, safe idempotent retries, and per-partner observability.",
         "Built the Experiences Passport MVP across backend and customer experience, including the data model, APIs, voucher issuance and lifecycle, redemption synchronization with orders, search result identification, and presentation in My Escapes.",
         "Built data models and telemetry with BigQuery, Snowplow, and Datadog to measure conversion, provider behavior, curation quality, and root causes of production failures.",
         "Increased flow reliability through APM, structured logs, monitors, cache warming, rate limiting, progressive rollout, and investigation of external dependencies driven by metrics and traces.",
@@ -285,7 +312,7 @@ export const resumeEn: ResumeContent = {
           role: "Tech Lead",
           bullets: [
             "Led projects for clients in financial services, retail, and digital platforms, defining architecture, feature decomposition, and delivery planning for multidisciplinary squads.",
-            "Took over an international Open Banking project for a major UK bank after the original technical lead left, coordinating 2 remote, multicultural teams on distributed service architecture and the validation of security, GDPR, and KYC requirements.",
+            "Took over an international Open Banking project for a major UK bank after the original technical lead left, coordinating 3 remote, multicultural squads on distributed service architecture and the validation of security, GDPR, and KYC requirements.",
             "Served as a technical reference through code reviews, mentoring, engineering guilds, standards, and alignment with Product, Delivery, and Commercial teams.",
           ],
         },
@@ -382,10 +409,10 @@ export const resumeEn: ResumeContent = {
     },
   ],
   education:
-    "Technologist Degree in Systems Analysis and Development – Centro Universitário Internacional UNINTER, 2024 – 2026 (completed May 2026)",
+    "Technologist Degree in Systems Analysis and Development – Centro Universitário Internacional UNINTER, 2023 – 2026 (completed May 2026)",
   certifications: [
     {
-      label: "IEEE Membership (2026, Credential ID 102431427)",
+      label: "IEEE Membership (2026)",
       issuer: "IEEE",
     },
     {
@@ -413,8 +440,8 @@ export const resumeEn: ResumeContent = {
   alura: aluraCertificates,
   languages: [
     "Portuguese: native.",
-    "English: current B1+/B2 proficiency, used professionally every day; EF SET C2 certificate earned in 2023.",
-    "Spanish: intermediate B1 (self-directed study and occasional professional use).",
+    "English: current B2 proficiency, used professionally every day; EF SET C2 certificate earned in 2023.",
+    "Spanish: elementary (self-directed study).",
   ],
   contact: [
     { label: "ivanhoinack@gmail.com", href: "mailto:ivanhoinack@gmail.com" },
@@ -438,8 +465,8 @@ export const resumePt: ResumeContent = {
     light: "Mudar para o tema claro",
   },
   headline:
-    "Engenheiro de Software Sênior | Backend, Full Stack e Arquitetura de Software | Node.js, TypeScript, AWS, sistemas distribuídos e IA aplicada",
-  meta: "Brasil, UTC-3 | Remoto / Global | Inglês: B1+/B2, uso profissional diário",
+    "Engenheiro de Software Sênior e Líder Técnico | Backend, Full Stack e Arquitetura de Software | Node.js, TypeScript, PHP, AWS, sistemas distribuídos e IA aplicada",
+  meta: "Brasil, UTC-3 | Remoto / Global | Inglês: B2, uso profissional diário",
   scheduleLabel: "Agendar conversa de 30 min com Ivan Hoinacki",
   technologiesLabel: "Tecnologias",
   downloads: [
@@ -485,20 +512,21 @@ export const resumePt: ResumeContent = {
     },
   ],
   summary: [
-    "Engenheiro de Software Sênior e Arquiteto de Software com mais de 15 anos de experiência projetando, modernizando e operando sistemas distribuídos, plataformas cloud e integrações críticas de produto. Atuação prática em turismo, e-commerce, varejo, bancos, ERP e automação industrial, combinando profundidade técnica com liderança de entregas complexas.",
-    "Na Luxury Escapes, assumo mudanças ponta a ponta na vertical de Experiences em serviços e interfaces B2C, B2B e administrativas, cobrindo busca, disponibilidade, reservas, vouchers, pedidos, analytics e integrações com fornecedores globais. Escalei em aproximadamente 16 vezes uma plataforma de curadoria com IA e entrego em TypeScript, Node.js, React, Ruby, PostgreSQL, BigQuery, Datadog e AWS.",
+    "Engenheiro de Software Sênior e Arquiteto de Software com mais de 15 anos de experiência projetando, modernizando e operando sistemas distribuídos, plataformas cloud e integrações críticas de produto. Atuação prática em software financeiro, turismo, e-commerce, varejo, bancos, ERP e automação industrial, combinando profundidade técnica com liderança de entregas complexas.",
+    "Na Prophix, lidero a engenharia de software financeiro, com foco em arquitetura, qualidade de código, mentoria, observabilidade de produção e adoção responsável de IA. Também atuo em meio período como avaliador independente de IA na GreenLight Workforce Solutions, revisando sites e protótipos gerados por IA quanto à funcionalidade, qualidade visual e aderência ao prompt. Anteriormente, na Luxury Escapes, liderei integrações e escalei em aproximadamente 16 vezes uma plataforma de curadoria com IA.",
     "Atuo em equipes internacionais e remotas como engenheiro hands-on e referência técnica, transformando problemas ambíguos em arquitetura, software testado, rollout observável e operação confiável. Estruturo ecossistemas de agentes com especificações, contexto por serviço, automações, testes e revisão humana, mantendo responsabilidade por segurança, qualidade e comportamento em produção.",
   ],
   highlights: [
-    "Ampliei em aproximadamente 16 vezes a curadoria de atrações com IA da Luxury Escapes, de 75 atrações em 5 cidades para mais de 1.193 atrações em 18 países e 56 cidades, com validação automatizada contra alucinações, duplicidades e dados geográficos inválidos.",
-    "Evoluí integrações B2B com fornecedores globais de turismo nos fluxos de disponibilidade, reservas, vouchers, cancelamentos, tarifas, conciliação e tratamento de falhas externas.",
+    "Estabeleci uma linha de base de observabilidade de produção com Datadog e desenhei um programa guiado e testado de adoção de agentes de código para engenheiros.",
+    "Ampliei em aproximadamente 16 vezes a curadoria de atrações com IA da Luxury Escapes, de 75 atrações em 5 cidades para mais de 1.193 atrações em múltiplos países e cidades, com validação automatizada contra alucinações, duplicidades e dados geográficos inválidos.",
+    "Evoluí integrações B2B com fornecedores globais de turismo nos fluxos de disponibilidade, reservas, vouchers, cancelamentos, tarifas, conciliação e tratamento de falhas externas, com design contract-first, retentativas idempotentes e observabilidade por parceiro.",
     "Reduzi em aproximadamente 40% o custo de logs distribuídos na ALLOS ao combinar OpenTelemetry, Prometheus e Grafana em uma arquitetura híbrida de observabilidade.",
     "Padronizei CI/CD, GitOps, qualidade, segurança e governança de cloud em 67 repositórios, criando uma base operacional comum para mais de 12 squads multidisciplinares.",
     "Reduzi bugs críticos de 69 para 35 em 4 semanas ao estruturar triagem, priorização por impacto, correções coordenadas e validação contínua com o time.",
     "Construí do zero as bases de engenharia web da Limber Software e ajudei a escalar uma equipe inicial de 2 pessoas para times especializados em backend, frontend, desenvolvimento móvel e qualidade.",
   ],
   skills: [
-    "Backend: TypeScript, Node.js, NestJS, Express, Java, Spring Boot, Spring Data (JPA/Hibernate), Spring Security, Actuator, Python, FastAPI, Ruby on Rails, Go, C#, ASP.NET, REST, GraphQL, gRPC, OpenAPI.",
+    "Backend: TypeScript, Node.js, NestJS, Express, PHP, Laravel, Java, Spring Boot, Spring Data (JPA/Hibernate), Spring Security, Actuator, Python, FastAPI, Ruby on Rails, Go, C#, ASP.NET, REST, GraphQL, gRPC, OpenAPI.",
     "Frontend: React, Angular, AngularJS e Vue.js.",
     "Nuvem e plataforma: AWS Lambda, API Gateway, Cognito, S3, EventBridge, SNS, SQS, SST, Azure, GCP, Docker, Kubernetes, Terraform, Helm, GitHub Actions, CircleCI, GitLab CI e Azure DevOps.",
     "Dados e observabilidade: PostgreSQL, PostGIS, DynamoDB, MongoDB, Redis, BigQuery, Snowplow, Datadog, OpenTelemetry, Prometheus e Grafana.",
@@ -509,19 +537,45 @@ export const resumePt: ResumeContent = {
   ],
   experience: [
     {
+      role: "Tech Lead Sênior III",
+      company: "Prophix",
+      companyUrl: "https://www.prophix.com/",
+      location: "Remoto | Toronto, Canadá",
+      period: "outubro de 2026 – atual",
+      intro: "Empresa de software de gestão de desempenho financeiro para médias e grandes empresas.",
+      bullets: [
+        "Lidero a engenharia de software financeiro, com foco em arquitetura, padrões de engenharia, revisão de código, mentoria e colaboração com Produto e QA.",
+        "Evoluo integrações bancárias, verificações automatizadas de qualidade, confiabilidade de releases e práticas de migrations de banco.",
+        "Estabeleci uma linha de base de desempenho em produção com Datadog e criei templates reutilizáveis de dashboards e monitores.",
+        "Desenhei um programa guiado e testado de adoção de agentes de código, com regras, skills, hooks, verificações de segurança e workshops práticos.",
+        "Propus e pilotei uma base de conhecimento de engenharia com PostgreSQL, pgvector, embeddings, FastAPI e MCP, com atribuição de fontes e proteção de dados sensíveis.",
+      ],
+      technologies: "PHP, Laravel, React, MySQL, Redis, AWS, Docker, GitHub Actions, PHPUnit, SonarQube, Datadog, Python, FastAPI, PostgreSQL, pgvector, Claude Code, MCP",
+    },
+    {
+      role: "AI Trainer (prestador de serviços, meio período)",
+      company: "GreenLight Workforce Solutions",
+      location: "Remoto",
+      period: "julho de 2026 – atual",
+      bullets: [
+        "Avalio lado a lado sites e protótipos gerados por IA quanto à qualidade visual, funcionalidade e aderência às instruções, com justificativas escritas e baseadas em evidências.",
+        "Reviso avaliações concluídas como parte do processo de controle de qualidade.",
+      ],
+    },
+    {
       role: "Senior Software Engineer",
       company: "Luxury Escapes",
       companyUrl: "https://luxuryescapes.com",
       location: "Remoto | Melbourne, Austrália",
-      period: "fevereiro de 2026 – atual",
+      period: "fevereiro de 2026 – setembro de 2026",
       intro:
         "Empresa global de comércio eletrônico para turismo que oferece hospedagens, experiências, passeios, traslados e pacotes de viagem em mercados internacionais.",
       bullets: [
-        "Atuo como Senior Software Engineer na vertical de Experiences, assumindo mudanças ponta a ponta em um ecossistema distribuído de serviços e interfaces B2C, B2B e administrativas para busca, disponibilidade, reservas, vouchers e integrações com fornecedores.",
-        "Implemento mudanças entre domínios em serviços Node.js, TypeScript e Ruby de diferentes squads, validando contratos, comportamento e integração antes do code review pelo time proprietário e do rollout em produção.",
-        "Escalei uma esteira de curadoria de atrações com IA de 75 atrações em 5 cidades para mais de 1.193 atrações em 18 países e 56 cidades.",
+        "Atuei como Senior Software Engineer na vertical de Experiences, assumindo mudanças ponta a ponta em um ecossistema distribuído de serviços e interfaces B2C, B2B e administrativas para busca, disponibilidade, reservas, vouchers e integrações com fornecedores.",
+        "Implementei mudanças entre domínios em serviços Node.js, TypeScript e Ruby de diferentes squads, validando contratos, comportamento e integração antes do code review pelo time proprietário e do rollout em produção.",
+        "Escalei uma esteira de curadoria de atrações com IA de 75 atrações em 5 cidades para mais de 1.193 atrações em múltiplos países e cidades.",
         "Automatizei a validação da curadoria sem depender de revisão manual por atração, combinando guardrails, geocodificação, Google Places, deduplicação e regras de qualidade para bloquear dados inválidos ou alucinados antes da publicação.",
-        "Evoluí integrações B2B com fornecedores globais de turismo, cobrindo disponibilidade, reservas, vouchers, cancelamentos, mapeamento de tarifas, conciliação e tratamento de falhas externas.",
+        "Evoluí integrações B2B com fornecedores globais de turismo, cobrindo disponibilidade, reservas, vouchers, cancelamentos, mapeamento de tarifas, conciliação e tratamento de falhas externas, com design contract-first, retentativas idempotentes e observabilidade por parceiro.",
         "Construí o MVP do Experiences Passport entre backend e experiência do cliente, incluindo modelo de dados, APIs, emissão e ciclo de vida de vouchers, sincronização de resgates com pedidos, identificação na busca e exibição no My Escapes.",
         "Construí modelos e telemetria com BigQuery, Snowplow e Datadog para medir conversão, comportamento de fornecedores, qualidade da curadoria e causas de falhas em produção.",
         "Aumentei a confiabilidade dos fluxos com APM, logs estruturados, monitores, cache warming, rate limiting, rollout progressivo e investigação de dependências externas por métricas e rastreamento.",
@@ -571,7 +625,7 @@ export const resumePt: ResumeContent = {
           role: "Líder Técnico",
           bullets: [
             "Assumi a liderança técnica de projetos para clientes dos setores financeiro, varejista e de plataformas digitais, definindo arquitetura, decomposição de funcionalidades e planejamento de entregas para squads multidisciplinares.",
-            "Assumi um projeto internacional de Open Banking de um grande banco do Reino Unido após a saída do líder técnico original, coordenando 2 equipes remotas e multiculturais na arquitetura distribuída dos serviços e na validação de requisitos de segurança, GDPR e KYC.",
+            "Assumi um projeto internacional de Open Banking de um grande banco do Reino Unido após a saída do líder técnico original, coordenando 3 squads remotas e multiculturais na arquitetura distribuída dos serviços e na validação de requisitos de segurança, GDPR e KYC.",
             "Atuei como referência técnica por meio de revisão de código, mentoria, guildas, padrões de engenharia e alinhamento com Produto, Delivery e Comercial.",
           ],
         },
@@ -668,9 +722,9 @@ export const resumePt: ResumeContent = {
     },
   ],
   education:
-    "Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas – Centro Universitário Internacional UNINTER, 2024 – 2026 (concluído em maio de 2026)",
+    "Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas – Centro Universitário Internacional UNINTER, 2023 – 2026 (concluído em maio de 2026)",
   certifications: [
-    { label: "Membro do IEEE (2026, credencial 102431427)", issuer: "IEEE" },
+    { label: "Membro do IEEE (2026)", issuer: "IEEE" },
     {
       label: "Certificado EF SET C2 de proficiência em inglês",
       issuer: "EF SET, 2023",
@@ -696,8 +750,8 @@ export const resumePt: ResumeContent = {
   alura: aluraCertificatesPt,
   languages: [
     "Português: nativo.",
-    "Inglês: nível atual B1+/B2, com uso profissional diário; certificado EF SET C2 obtido em 2023.",
-    "Espanhol: proficiência média B1 (estudo autônomo e uso ocasional no trabalho).",
+    "Inglês: nível atual B2, com uso profissional diário; certificado EF SET C2 obtido em 2023.",
+    "Espanhol: básico (estudo autônomo).",
   ],
   contact: [
     { label: "ivanhoinack@gmail.com", href: "mailto:ivanhoinack@gmail.com" },

@@ -63,7 +63,7 @@ export default function App() {
         ? isPortuguese
           ? "Currículo de Ivan Hoinacki, Engenheiro de Software Sênior e Arquiteto de Software com mais de 15 anos em backend, sistemas distribuídos, cloud, integrações e engenharia de agentes."
           : "Resume of Ivan Hoinacki, Senior Software Engineer and Software Architect with more than 15 years in backend, distributed systems, cloud, integrations, and agent engineering."
-        : "Ivan Hoinacki is a Senior Software Engineer focused on backend platforms, cloud-native systems, travel technology, and AI-assisted engineering."
+        : "Ivan Hoinacki is a Senior Software Engineer focused on technical leadership, backend platforms, financial software, cloud-native systems, and applied AI."
     );
   }, [route]);
 
