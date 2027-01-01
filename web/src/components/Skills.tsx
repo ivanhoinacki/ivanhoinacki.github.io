@@ -12,7 +12,7 @@ const skillGroups = [
     icon: Braces,
     title: "Backend Engineering",
     description: "Distributed services and product integrations built for change.",
-    skills: ["TypeScript", "Node.js", "Java", "Spring Boot", "Ruby", "Rails", "Kafka", "REST"]
+    skills: ["TypeScript", "Node.js", "PHP", "Laravel", "Java", "Spring Boot", "Ruby", "Rails", "Kafka", "REST"]
   },
   {
     icon: CloudCog,
@@ -36,7 +36,7 @@ const skillGroups = [
     icon: Bot,
     title: "AI Engineering",
     description: "Production-minded AI workflows with context, validation, and guardrails.",
-    skills: ["RAG", "MCP", "LLM workflows", "AI agents", "OpenAI API", "Anthropic API"]
+    skills: ["RAG", "MCP", "AI evaluation", "LLM workflows", "AI agents", "OpenAI API", "Anthropic API"]
   },
   {
     icon: UsersRound,

@@ -2,12 +2,30 @@ import { BriefcaseBusiness, CalendarDays, MapPin } from "lucide-react";
 
 const experience = [
   {
+    role: "Senior Technical Lead III",
+    company: "Prophix",
+    period: "Oct 2026 – Present",
+    location: "Remote · Canada",
+    summary:
+      "Leading financial software engineering across architecture, banking integrations, quality, production observability, and responsible AI adoption.",
+    technologies: ["PHP", "Laravel", "React", "AWS", "Datadog", "AI agents"]
+  },
+  {
+    role: "AI Trainer (independent, part-time)",
+    company: "GreenLight Workforce Solutions",
+    period: "Jul 2026 – Present",
+    location: "Remote",
+    summary:
+      "Evaluating AI-generated websites and prototypes for visual quality, functionality, and prompt adherence, with evidence-based quality review.",
+    technologies: ["AI evaluation", "Quality review", "Written assessment"]
+  },
+  {
     role: "Senior Software Engineer",
     company: "Luxury Escapes",
-    period: "Feb 2026 – Present",
+    period: "Feb 2026 – Sep 2026",
     location: "Remote · Australia",
     summary:
-      "Building travel technology across provider integrations, booking flows, search and discovery, operational reliability, and AI-powered attraction curation.",
+      "Built travel technology across provider integrations, booking flows, search and discovery, operational reliability, and AI-powered attraction curation.",
     technologies: ["TypeScript", "Node.js", "NestJS", "PostgreSQL", "AWS", "Datadog", "GenAI"]
   },
   {
@@ -22,7 +40,7 @@ const experience = [
   {
     role: "Tech Lead / Senior Software Engineer",
     company: "ília",
-    period: "2020 – 2024",
+    period: "2020 – 2025",
     location: "Remote · Brazil",
     summary:
       "Led architecture and delivery for international banking, loyalty, mobility, and enterprise products in multidisciplinary teams.",

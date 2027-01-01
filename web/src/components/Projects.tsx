@@ -16,7 +16,7 @@ const work = [
     title: "AI-powered attraction curation",
     description:
       "A guarded data pipeline combining model workflows, geospatial validation, deduplication, and place-quality checks for travel discovery.",
-    metrics: ["18 countries", "56 cities", "1,193+ attractions"],
+    metrics: ["~16x scale", "1,193+ attractions", "Geospatial validation"],
     href: "#contact"
   },
   {

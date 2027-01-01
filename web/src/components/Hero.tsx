@@ -53,15 +53,14 @@ export function Hero() {
             <p className="eyebrow">Hello, I&apos;m</p>
             <h1>Ivan Hoinacki</h1>
             <p className="hero-title">
-              Senior Software Engineer
+              Senior Software Engineer &amp; Technical Lead
               <br />
               Backend, Platform &amp; AI Engineering
             </p>
           </div>
 
           <p className="hero-description">
-            I build resilient backend platforms, cloud-native services, and AI-enabled products
-            that turn complex business problems into reliable customer experiences.
+            I lead engineering and build resilient backend platforms, cloud-native services, and AI-enabled products that turn complex business problems into reliable customer experiences.
           </p>
 
           <div className="hero-actions">
